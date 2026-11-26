@@ -1,6 +1,10 @@
 # @tradejs/strategy-grid-classic
 
-TradeJS strategy plugin providing `GridClassic`.
+GridClassic sets several entry levels around a sideways price range. Depending
+on the settings, it can look for price to return toward the middle or move
+beyond the range.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/grid-classic).
 
 ## Strategy overview
 
